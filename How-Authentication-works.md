@@ -25,3 +25,6 @@ As above.
 ### `auth`
 #### Description
 It should be used only internally. If there is no cookies (`jwt_token` or `jwt_token_expiry`) or if `jwt_token` already expired it invokes `refreshToken`. In other case it creates sets timeout to invoke `refreshToken` exactly one minute before token expiry. 
+
+## Import
+It can be imported to component via `@/auth` path.
