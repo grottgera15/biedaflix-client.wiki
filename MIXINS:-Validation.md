@@ -1,10 +1,11 @@
-# Table of content #
+## Table of content #
 1. [Data](#data)
 2. [Methods](#methods)
 3. [Import](#import)
 
-# Data
-## Validations
+# Validation
+## Data
+### `Validations`
 Object that contains results of every validation that were performed inside the component. It should be used only internally in mixin.
 ### Example
 ```javascript
@@ -15,10 +16,10 @@ validations: {
     name_simpleText: true
 }
 ```
-# Methods
-## simpleTextValidation
+## Methods
+### `simpleTextValidation`
 Checks if provided text is longer than 0 chars.
-### Arguments
+#### Arguments
 1. `fieldName`
     * type: `string`
     * First part of a field name, that will be used in `validations` object. For consistency it should be same with the original field.
@@ -26,21 +27,21 @@ Checks if provided text is longer than 0 chars.
     * type: `string`
     * Text to validate.
 
-## fileTypeValidation
+### `fileTypeValidation`
 Checks if provided file is `File` and if it is, checks for the file type. 
-### Arguments
-1. `fieldName`
+#### Arguments
+*  `fieldName`
     * type: `string`
     * As above.
-2. `file`
+*  `file`
     * type: `File`
     * File to validate.
-3. `type`
+*  `type`
     * type: `string`
     * Type to check, ex. `'video'` or `'image'`. It can be more specific, for example `'video/mp4'`.
 
-## fullValidation
+### `fullValidation`
 Checks if all validations from `validations` object are positive.
 
-# Import
+## Import
 It can be imported to component via `@mixins/validationMixin` path.
