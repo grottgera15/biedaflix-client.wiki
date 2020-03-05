@@ -18,7 +18,7 @@ validations: {
 # Methods
 ## simpleTextValidation
 Checks if provided text is longer than 0 chars.
-### Properties
+### Arguments
 1. `fieldName`
     * type: `string`
     * First part of a field name, that will be used in `validations` object. For consistency it should be same with the original field.
@@ -28,7 +28,7 @@ Checks if provided text is longer than 0 chars.
 
 ## fileTypeValidation
 Checks if provided file is `File` and if it is, checks for the file type. 
-### Properties
+### Arguments
 1. `fieldName`
     * type: `string`
     * As above.
