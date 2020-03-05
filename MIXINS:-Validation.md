@@ -1,3 +1,8 @@
+# Table of content #
+1. [Data](#data)
+2. [Methods](#methods)
+3. [Import](#import)
+
 # Data
 ## Validations
 Object that contains results of every validation that were performed inside the component.
@@ -36,3 +41,6 @@ Checks if provided file is `File` and if it is, checks for the file type.
 
 ## fullValidation
 Checks if all validations from `validations` object are positive.
+
+# Import
+It can be imported to component via `@mixins/validationMixin` path.
