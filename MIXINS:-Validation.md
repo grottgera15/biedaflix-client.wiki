@@ -27,6 +27,8 @@ Checks if provided text is longer than 0 chars.
     * type: `string`
     * Text to validate.
 
+***
+
 ### `fileTypeValidation`
 Checks if provided file is `File` and if it is, checks for the file type. 
 #### Arguments
@@ -39,6 +41,8 @@ Checks if provided file is `File` and if it is, checks for the file type.
 *  `type`
     * type: `string`
     * Type to check, ex. `'video'` or `'image'`. It can be more specific, for example `'video/mp4'`.
+
+***
 
 ### `fullValidation`
 Checks if all validations from `validations` object are positive.
