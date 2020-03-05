@@ -5,7 +5,7 @@
 
 # Data
 ## Validations
-Object that contains results of every validation that were performed inside the component.
+Object that contains results of every validation that were performed inside the component. It should be used only internally in mixin.
 ### Example
 ```javascript
 validations: {
