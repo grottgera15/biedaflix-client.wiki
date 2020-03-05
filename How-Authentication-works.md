@@ -7,20 +7,23 @@ All auth implementations can be found in `/src/auth.js`. This article covers eve
 Main authentication function. If response status equals 200 it invokes `auth`.
 #### Arguments
 This function takes arguments as object.
-* login
-    * type: `string`
-    * User email or username (as server wiki stands).
-* password
-    * type: `string`
-    * User password.
+
+Argument | Type | Description
+-|-|-
+`login` | `string` | User email or username (as server wiki stands).
+`password` | `string` | User password.
 #### Returns
 It can throw errors if `axios` fail to connect to API. In all other cases it returns response status.
+
+***
 
 ### `refreshToken`
 #### Description
 Function that refresh both provided tokens and cookie with token expiry. If response status equals 200 it invokes `auth`.
 #### Returns
 As above.
+
+***
 
 ### `auth`
 #### Description
