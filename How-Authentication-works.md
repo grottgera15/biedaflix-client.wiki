@@ -31,3 +31,12 @@ It should be used only internally. If there is no cookies (`jwt_token` or `jwt_t
 
 ## Import
 It can be imported to component via `@/auth` path.
+
+***
+
+### `updateUser`
+#### Description
+It should be used only internally. It unpacks user data from `jwt_token` cookie. If cookie is not present it will throw a reference errow. Unpacked user is then stored inside `vuex` store.
+
+## Import
+It can be imported to component via `@/auth` path.
